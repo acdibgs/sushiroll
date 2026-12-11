@@ -1,4 +1,4 @@
-# Reach2Beach
+# Sushiroll
 
 Static HTML website for Reach2Beach, deployed with Azure Static Web Apps.
 
